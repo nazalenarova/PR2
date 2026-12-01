@@ -1,0 +1,31 @@
+﻿<Window x:Class="UP1PR2.AppointmentWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:UP1PR2"
+        mc:Ignorable="d"
+        Title="AppointmentWindow" Height="400" Width="300">
+    <Border BorderBrush="Black" BorderThickness="1" Padding="10">
+        <StackPanel>
+
+            <TextBlock Text="Клиент"/>
+            <TextBox x:Name="ClientBox" IsEnabled="False" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Тренировка"/>
+            <ComboBox x:Name="SpecialtyBox" SelectionChanged="SpecialtyBox_SelectionChanged" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Тренер"/>
+            <ComboBox x:Name="TrainerBox" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Дата"/>
+            <DatePicker x:Name="DatePicker" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Время"/>
+            <TextBox x:Name="TimeBox" Margin="0,0,0,10"/>
+
+            <Button Content="Записать" Click="Save_Click"/>
+
+        </StackPanel>
+    </Border>
+</Window>
